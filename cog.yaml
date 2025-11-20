@@ -1,0 +1,34 @@
+build:
+  gpu: true
+  cuda: "12.1"
+  python_version: "3.10"
+  system_packages:
+    - ffmpeg
+    - libsm6
+    - libxext6
+  python_packages:
+    - torch==2.1.0
+    - torchvision==0.16.0
+    - torchaudio==2.1.0
+    - diffusers==0.27.2
+    - transformers==4.37.2
+    - accelerate==0.24.1
+    - safetensors==0.4.3
+    - insightface==0.7.3
+    - onnxruntime-gpu==1.16.3
+    - opencv-python==4.9.0.80
+    - ffmpeg-python==0.2.0
+    - numpy==1.26.4
+    - pydantic==1.10.15
+    - pillow==10.2.0
+    - einops==0.7.0
+    - scipy==1.11.4
+    - xformers==0.0.22
+    - tqdm==4.66.1
+    - requests==2.31.0
+    - huggingface-hub==0.20.2
+    - rich==13.7.0
+    - psutil==5.9.8
+  run:
+    - python script/download_weights.py
+predict: "predict.py:Predictor"
